@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vitória Pães | Panificadora e Confeitaria em Campo Grande</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--g:#1c1b1a;--gd:#0f0f0f;--o:#c9a24a;--f:#d98a2b;--c:#f7f0e2;--a:#efe4cb;--m:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Karla,sans-serif;background:var(--c);color:var(--g)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.w{padding:clamp(64px,9vw,112px) var(--m);max-width:1280px;margin:0 auto}
+.dk{background:var(--g);color:var(--c)}.dk .k{color:var(--o)}
+.k{font:700 13px/1 Karla;letter-spacing:.2em;text-transform:uppercase;color:#8a5a14;margin-bottom:18px;display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--o);color:var(--gd);font:700 16px Karla;text-decoration:none;border:2px solid var(--o)}
+.btn.l{background:none;color:inherit;border-color:currentColor}
+.fr{height:10px;background:repeating-linear-gradient(90deg,var(--o) 0 40px,var(--g) 40px 80px)}
+/* topo */
+header.top{background:var(--g);color:var(--c);position:relative}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);border-bottom:1px solid #3a3835}
+.logo{font:800 26px 'Big Shoulders Display';text-transform:uppercase;letter-spacing:.06em;color:var(--o)}
+.nav a.tel{color:var(--c);font-weight:700;text-decoration:none;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);}
+.hero .pic{aspect-ratio:4/3.1;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--m) 56px}
+.hero h1{font-size:clamp(54px,15vw,112px);font-weight:900}
+.hero h1 em{font-style:normal;color:var(--o)}
+.hero p{margin:20px 0 28px;max-width:46ch;font-size:19px;color:#e6dcc6}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:min(80vh,760px)}.hero .pic{order:2;aspect-ratio:auto}.hero .tx{align-self:center;padding:48px var(--m)}}
+.nota{background:var(--o);color:var(--gd);display:flex;gap:18px 40px;flex-wrap:wrap;justify-content:center;align-items:baseline;padding:20px var(--m);font-weight:700}
+.nota b{font:900 44px/1 'Big Shoulders Display'}
+/* vitrine */
+.sec h2{font-size:clamp(42px,9vw,84px);font-weight:900;margin-bottom:14px}
+.sec .lead{max-width:52ch;margin-bottom:44px;color:#4b463d}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;box-shadow:8px 8px 0 var(--g);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/3}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .b{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:36px;font-weight:800}
+.card p{color:#4b463d;flex:1}
+.card .btn{align-self:flex-start;min-height:48px;padding:0 22px}
+@media(min-width:760px){.vit{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(-n+2){grid-column:span 3}.card:nth-child(-n+2) .pic{aspect-ratio:16/11}}
+/* casa */
+.casa{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .pic img{width:100%}
+.casa h2{font-size:clamp(42px,9vw,80px);font-weight:900;margin-bottom:18px}
+.casa dl{margin-top:26px;display:grid;gap:14px}.casa dt{font:700 13px Karla;letter-spacing:.18em;text-transform:uppercase;color:var(--o)}
+@media(min-width:900px){.casa{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.frase{font:800 clamp(34px,7.5vw,72px)/1 'Big Shoulders Display';text-transform:uppercase;max-width:20ch}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .pic{aspect-ratio:1/1}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .pic.big{grid-column:span 2;aspect-ratio:16/10}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .pic.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+/* depoimento */
+.dep blockquote{font:500 clamp(22px,4.4vw,34px)/1.35 Karla;max-width:30ch;margin:0 0 22px}
+.dep cite{font:700 15px Karla;font-style:normal;color:var(--o)}
+/* pedido */
+.ped{background:var(--a)}
+.ped form{background:#fff;border:3px solid var(--g);padding:28px;max-width:720px;box-shadow:10px 10px 0 var(--o)}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+legend{font:800 30px 'Big Shoulders Display';text-transform:uppercase;margin-bottom:14px}
+.ped label:has(input[type=checkbox]){display:flex;align-items:center;padding:10px 14px;border:2px solid var(--g);background:#fff;font-weight:700}
+.ped label:has(input[type=checkbox]:checked){background:var(--g);color:var(--o)}
+.ped label:has(:focus-visible){outline:3px solid var(--f);outline-offset:2px}
+.ped input[type=text]{border:2px solid var(--g);padding:0 14px;margin:8px 0 18px;background:#fff;font-family:Karla}
+[data-msg]{background:var(--c);padding:14px;margin-bottom:18px;font-size:15px;border-left:5px solid var(--o)}
+/* duvidas */
+details{border-top:2px solid #3a3835}details:last-of-type{border-bottom:2px solid #3a3835}
+summary{font:800 26px 'Big Shoulders Display';text-transform:uppercase;padding:10px 0}
+details p{padding:0 0 22px;max-width:60ch;color:#d9cfb8}
+/* horario */
+.hor{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #3a3835}
+.hor li span:last-child{font-weight:700;color:var(--o)}
+@media(min-width:900px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--gd);color:#bdb29a;padding:40px var(--m) 120px;font-size:14px;text-align:center}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}
+.fixo .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+@media(min-width:900px){.fixo{display:none}}
+.card:nth-child(1) img{object-position:50% 40%}.card:nth-child(2) img{object-position:50% 72%}.card:nth-child(3) img{object-position:50% 48%}.card:nth-child(5) img{object-position:50% 42%}
+</style></head><body>
+<header class="top">
+ <div class="nav"><span class="logo">Vitória Pães</span><a class="tel" href="#pedido">Fazer pedido</a></div>
+ <div class="hero">
+  <div class="pic" data-abre="0"><img src="img/topo-mesa.jpg" alt="Mesa com pães fatiados, bolo de anel, torta de frutas vermelhas e torta dourada" width="1200" height="650" fetchpriority="high"></div>
+  <div class="tx" data-cta-topo>
+   <h1 data-abre="1">Pães, bolos e<br><em>salgados</em><br>na mesa</h1>
+   <p data-abre="2">Panificadora e confeitaria na Vila Taquarussu, em Campo Grande. Veja o que tem na mesa e peça pelo WhatsApp.</p>
+   <div class="bt" data-abre="3"><a class="btn" data-btn href="#pedido">Monte seu pedido</a><a class="btn l" data-btn href="#mesa">Ver a mesa</a></div>
+  </div>
+ </div>
+</header>
+<div class="nota"><span><b>4,5</b> nota no Google</span><span><b>959</b> avaliações</span></div>
+
+<section class="sec w" id="mesa">
+ <span class="k">A mesa da casa</span><h2>O que sai do balcão</h2>
+ <p class="lead">Cinco coisas que aparecem nas fotos da casa. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+ <div class="vit">
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Cestas de pães e pãezinhos alongados dourados" loading="lazy" width="1200" height="400"></div><div class="b"><h3>Pães e pãezinhos</h3><p>Cestas de pão dourado e de pãezinhos alongados, lado a lado na mesa.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208?text=Oi%2C%20Vit%C3%B3ria%20P%C3%A3es!%20Quero%20pedir%20p%C3%A3es%20e%20p%C3%A3ezinhos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/tortas.jpg" alt="Torta de frutas vermelhas e torta dourada" loading="lazy" width="1200" height="400"></div><div class="b"><h3>Tortas</h3><p>Uma torta coberta de frutas vermelhas e outra de massa alta e dourada.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208?text=Oi%2C%20Vit%C3%B3ria%20P%C3%A3es!%20Quero%20pedir%20tortas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo com cobertura clara no pedestal de vidro" loading="lazy" width="1200" height="800"></div><div class="b"><h3>Bolos no pedestal</h3><p>Bolo com cobertura clara no pedestal de cristal, com a cúpula de vidro ao lado.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208?text=Oi%2C%20Vit%C3%B3ria%20P%C3%A3es!%20Quero%20pedir%20bolo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/anel.jpg" alt="Bolo de anel com açúcar, rosquinhas e biscoitos em taças de vidro" loading="lazy" width="1200" height="480"></div><div class="b"><h3>Bolo de anel e biscoitos</h3><p>Bolo de anel polvilhado no centro, rosquinhas e biscoitos nas taças de cristal.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208?text=Oi%2C%20Vit%C3%B3ria%20P%C3%A3es!%20Quero%20pedir%20bolo%20de%20anel%20e%20biscoitos.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir</a></div></article>
+  <article class="card" data-entra="foto"><div class="pic"><img src="img/burger.jpg" alt="Hambúrguer com alface, tomate e queijo" loading="lazy" width="850" height="720"></div><div class="b"><h3>Hambúrguer</h3><p>Pão dourado, alface, tomate e queijo derretido sobre o hambúrguer.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208?text=Oi%2C%20Vit%C3%B3ria%20P%C3%A3es!%20Quero%20pedir%20hamb%C3%BArguer.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir</a></div></article>
+ </div>
+</section>
+<div class="fr"></div>
+
+<section class="dk"><div class="w">
+ <div class="casa">
+  <div data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Fachada da Vitória Pães, panificadora e confeitaria" loading="lazy" width="1400" height="781"></div></div>
+  <div><span class="k">A casa</span><h2>Panificadora<br>e confeitaria</h2>
+   <p>Fachada grafite com o letreiro Vitória Pães na esquina, e por dentro um salão com mesas, balcão de bolos e uma mercearia com pães embalados.</p>
+   <dl><div><dt>Endereço</dt><dd>R. Eng. Roberto Mange, 1867<br>Vila Taquarussu, Campo Grande - MS</dd></div><div><dt>WhatsApp</dt><dd>(67) 99277-0208</dd></div></dl></div>
+ </div>
+</div></section>
+
+<section class="w"><p class="frase" data-palavras>Pão na mesa, bolo no pedestal e lugar para sentar.</p></section>
+
+<section class="w" style="padding-top:0"><span class="k">Por dentro</span><h2 style="font:900 clamp(42px,9vw,84px)/.95 'Big Shoulders Display';text-transform:uppercase;margin-bottom:32px">Galeria</h2>
+ <div class="gal">
+  <div class="pic big"><img src="img/f0.jpg" alt="Salão com mesas, cadeiras e balcão ao fundo" loading="lazy" width="1400" height="788"></div>
+  <div class="pic"><img src="img/mesa-longe.jpg" alt="Mesa preta com pães fatiados e bolo de anel" loading="lazy" width="1200" height="857"></div>
+  <div class="pic"><img src="img/balcao.jpg" alt="Balcão com bolo sob cúpula e vitrine ao fundo" loading="lazy" width="941" height="800"></div>
+  <div class="pic"><img src="img/f4.jpg" alt="Mercearia e pães embalados ao lado das mesas" loading="lazy" width="1400" height="788"></div>
+  <div class="pic"><img src="img/bolos-real.jpg" alt="Rocambole e bolos em pedestais sobre bancada de granito" loading="lazy" width="941" height="800"></div>
+ </div></section>
+
+<section class="dk dep"><div class="w">
+ <span class="k">Quem deu 5 estrelas</span>
+ <blockquote>“Conheço desde antes da reforma, como sempre tudo muito agradável . Estive com amigos esses dias atrás e mesmo em um dia lotado de domingo ( dia das eleições) tivemos um bom atendimento. Os lanches são muito bons , ambiente famíliar. Mais uma vez obrigada”</blockquote>
+ <cite>Cliente, no Google</cite>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+ <span class="k">Monte o pedido</span><h2 style="font:900 clamp(42px,9vw,84px)/.95 'Big Shoulders Display';text-transform:uppercase;margin-bottom:32px">Escolha e envie</h2>
+ <form data-pedido="5567992770208" data-oi="Oi, Vitória Pães! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>O que vai hoje?</legend>
+   <label><input type="checkbox" value="pães e pãezinhos" checked>Pães e pãezinhos</label>
+   <label><input type="checkbox" value="tortas">Tortas</label>
+   <label><input type="checkbox" value="bolo">Bolo</label>
+   <label><input type="checkbox" value="bolo de anel e biscoitos">Bolo de anel e biscoitos</label>
+   <label><input type="checkbox" value="hambúrguer">Hambúrguer</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite"></p>
+  <a class="btn" data-btn data-envia href="https://wa.me/5567992770208" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="dk"><div class="w">
+ <span class="k">Dúvidas</span><h2 style="font:900 clamp(42px,9vw,84px)/.95 'Big Shoulders Display';text-transform:uppercase;margin-bottom:32px">Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o pedido" e toque em enviar. A mensagem já vai escrita para o WhatsApp da casa.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h às 20h. Domingo, das 6h às 12h.</p></details>
+ <details><summary>Dá para ir até aí?</summary><p>Dá sim: R. Eng. Roberto Mange, 1867, Vila Taquarussu, Campo Grande - MS. Tem salão com mesas.</p></details>
+</div></section>
+
+<section class="dk" style="border-top:10px solid var(--o)"><div class="w hor">
+ <div><span class="k">Horário</span><h2 style="font:900 clamp(42px,9vw,84px)/.95 'Big Shoulders Display';text-transform:uppercase;margin-bottom:24px">Abre cedo</h2>
+  <ul><li><span>Segunda a sábado</span><span>6h às 20h</span></li><li><span>Domingo</span><span>6h às 12h</span></li></ul></div>
+ <div><span class="k">Onde fica</span><p style="font-size:22px;margin-bottom:24px">R. Eng. Roberto Mange, 1867<br>Vila Taquarussu<br>Campo Grande - MS, 79006-630</p>
+  <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5567992770208">Chamar no WhatsApp</a></div>
+</div></section>
+<footer>Vitória Pães · Panificadora e Confeitaria · Campo Grande, MS</footer>
+<div class="fixo" id="fx"><a class="btn" data-btn href="#pedido">Monte seu pedido</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fx').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
